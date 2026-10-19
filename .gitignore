@@ -1,0 +1,11 @@
+# system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# editor folders
+.vscode/
+.idea/
+
+# packaged copies of the site
+*.zip
