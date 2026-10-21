@@ -517,6 +517,9 @@ a.lang{display:inline-block;text-decoration:none}
 
 /* the loading-screen name is Latin letters: always left-to-right, also on the Arabic page */
 .ld-name{direction:ltr}
+/* loader block sits at left:50%, so without this it only gets half the screen and the name wraps on phones */
+.ld-c{width:max-content;max-width:calc(100vw - 32px)}
+.ld-name{white-space:nowrap;font-size:min(15px,3.6vw)}
 
 /* buttons never break their label over two lines */
 .btn{white-space:nowrap}

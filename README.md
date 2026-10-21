@@ -3,8 +3,8 @@
 The official website of Zayam Investment (زيام للاستثمار), the investment arm of Tam Holding Group, Lusail, Qatar.
 It is a static website (plain HTML, CSS and JavaScript). There is nothing to install or build, and it runs on any web hosting.
 
-- English: `index.html` → `https://zayamrock.com/`
-- Arabic (right-to-left): `ar/index.html` → `https://zayamrock.com/ar/`
+- English: `index.html` → `https://zayaminvestment.com/`
+- Arabic (right-to-left): `ar/index.html` → `https://zayaminvestment.com/ar/`
 - Each of the 7 services opens its own detail view (for example `/#/service/strategic-investment`) in both languages.
 
 ---
@@ -61,7 +61,7 @@ robots.txt            tells search engines the site may be indexed
 
 After changing `style.css` or `main.js`, change `?v=1` to `?v=2` (then `?v=3`, …) where those files are linked near the top and bottom of **both** `index.html` and `ar/index.html`. That makes visitors' browsers load the new version.
 
-**Different domain?** The site is set up for `https://zayamrock.com`. If it goes on another domain, search and replace `https://zayamrock.com` in `index.html`, `ar/index.html`, `sitemap.xml` and `robots.txt`. Replace only the `https://` address, not the email address.
+**Different domain?** The site is set up for `https://zayaminvestment.com`. If it goes on another domain, search and replace `https://zayaminvestment.com` in `index.html`, `ar/index.html`, `sitemap.xml` and `robots.txt`. Replace only the `https://` address, not the email address.
 
 ---
 
@@ -82,7 +82,7 @@ After changing `style.css` or `main.js`, change `?v=1` to `?v=2` (then `?v=3`, �
    - Send a test message from the website's form.
    - Check the inbox of **info@zayamrock.com** (and the spam folder) for an email from **FormSubmit** titled "Activate Form" and click **Activate**.
    - From then on every message from the website arrives in that inbox. If sending ever fails, the visitor's email app opens instead, so no enquiry is lost.
-7. Optional: in Google Search Console, add the domain and submit `https://zayamrock.com/sitemap.xml` so Google finds both language pages.
+7. Optional: in Google Search Console, add the domain and submit `https://zayaminvestment.com/sitemap.xml` so Google finds both language pages.
 
 ---
 

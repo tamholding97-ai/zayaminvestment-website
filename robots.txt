@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://zayamrock.com/sitemap.xml
+Sitemap: https://zayaminvestment.com/sitemap.xml
