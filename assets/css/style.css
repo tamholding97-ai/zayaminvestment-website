@@ -517,9 +517,11 @@ a.lang{display:inline-block;text-decoration:none}
 
 /* the loading-screen name is Latin letters: always left-to-right, also on the Arabic page */
 .ld-name{direction:ltr}
-/* loader block sits at left:50%, so without this it only gets half the screen and the name wraps on phones */
-.ld-c{width:max-content;max-width:calc(100vw - 32px)}
+/* loader block spans the full width (centred with align-items), so the name never gets squeezed into half the screen on phones */
+.ld-c{left:0;right:0;transform:translateY(-50%)}
+#loader.out .ld-c{transform:translateY(-50%) scale(1.12)}
 .ld-name{white-space:nowrap;font-size:min(15px,3.6vw)}
+.ld-name .w1,.ld-name .w2{flex-shrink:0;white-space:nowrap}
 
 /* buttons never break their label over two lines */
 .btn{white-space:nowrap}
